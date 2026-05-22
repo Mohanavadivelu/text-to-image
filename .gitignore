@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Generated images
+output/
+
+# Input images (often large binaries)
+input/
+
+# Model cache (stored in ~/.cache/huggingface, not here)
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
